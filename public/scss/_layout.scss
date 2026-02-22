@@ -1,0 +1,92 @@
+// Base reset & layout
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: $font-family;
+    font-size: $font-size-base;
+    color: $color-text;
+    background-color: $color-bg;
+    line-height: $line-height-base;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: $color-link;
+    text-decoration: none;
+
+    &:hover {
+        color: $color-link-hover;
+    }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    max-width: $container-width;
+    margin: 0 auto;
+    padding: 0 $spacing-sm;
+}
+
+.site-main {
+    padding: $spacing-lg 0 $spacing-xl;
+}
+
+// Empty / error states
+.empty-state {
+    text-align: center;
+    padding: $spacing-xl 0;
+    color: $color-text-light;
+}
+
+.error-page {
+    text-align: center;
+    padding: $spacing-xl 0;
+
+    .error-code {
+        font-size: 80px;
+        font-weight: 700;
+        color: $color-dark;
+        line-height: 1;
+        margin-bottom: $spacing-sm;
+    }
+
+    .error-message {
+        color: $color-text-light;
+        margin-bottom: $spacing-md;
+    }
+
+    .btn-back {
+        display: inline-block;
+        padding: 10px 24px;
+        background: $color-dark;
+        color: #fff;
+        border-radius: $radius-sm;
+        font-size: $font-size-sm;
+
+        &:hover {
+            background: $color-dark-alt;
+            color: #fff;
+        }
+    }
+}
+
+// Responsive
+@media (max-width: $bp-tablet) {
+    .site-main {
+        padding: $spacing-md 0 $spacing-lg;
+    }
+}

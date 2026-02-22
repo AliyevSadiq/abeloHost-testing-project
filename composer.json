@@ -1,0 +1,24 @@
+{
+    "name": "blog/core-php",
+    "description": "Core PHP Blog with MVC + Service/Repository pattern",
+    "type": "project",
+    "require": {
+        "php": "^8.1",
+        "smarty/smarty": "^4.3",
+        "vlucas/phpdotenv": "^5.5",
+        "scssphp/scssphp": "^1.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Seeders\\Contracts\\": "database/seeders/Contracts/",
+            "Database\\Seeders\\": "database/seeders/",
+            "Database\\": "database/"
+        }
+    },
+    "scripts": {
+        "build-css": "php scripts/build-scss.php",
+        "seed": "php database/seeders/DatabaseSeeder.php",
+        "migrate": "php database/migrations/migrate.php"
+    }
+}

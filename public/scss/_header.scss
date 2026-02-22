@@ -1,0 +1,25 @@
+.site-header {
+    background-color: $color-dark;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+    .container {
+        display: flex;
+        align-items: center;
+    }
+
+    .logo {
+        color: #ffffff;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-decoration: none;
+
+        &:hover {
+            color: rgba(255, 255, 255, 0.85);
+        }
+    }
+}

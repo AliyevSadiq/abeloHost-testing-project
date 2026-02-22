@@ -1,0 +1,127 @@
+// ── Single post page ─────────────────────────────────────────────────────────
+
+.post-single {
+    max-width: 760px;
+    margin: 0 auto $spacing-xl;
+}
+
+.post-header {
+    margin-bottom: $spacing-md;
+}
+
+.post-categories {
+    display: flex;
+    gap: $spacing-xs;
+    flex-wrap: wrap;
+    margin-bottom: $spacing-sm;
+
+    .post-category-tag {
+        font-size: $font-size-xs;
+        background: $color-tag-bg;
+        color: $color-tag-text;
+        padding: 4px 10px;
+        border-radius: 30px;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+
+        &:hover {
+            background: $color-dark;
+            color: #fff;
+        }
+    }
+}
+
+.post-title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: $color-dark;
+    margin-bottom: $spacing-xs;
+
+    @media (max-width: $bp-mobile) {
+        font-size: 24px;
+    }
+}
+
+.post-meta {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+
+    .post-date,
+    .post-views {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+    }
+}
+
+.post-image-wrap {
+    margin-bottom: $spacing-md;
+
+    .post-image {
+        width: 100%;
+        max-height: 440px;
+        object-fit: cover;
+        border-radius: $radius-md;
+    }
+}
+
+.post-description {
+    font-size: 17px;
+    font-weight: 400;
+    color: $color-text-light;
+    line-height: 1.7;
+    margin-bottom: $spacing-md;
+    padding-bottom: $spacing-md;
+    border-bottom: 1px solid $color-border;
+}
+
+.post-content {
+    font-size: $font-size-base;
+    line-height: 1.8;
+    color: $color-text;
+
+    p   { margin-bottom: $spacing-sm; }
+    h2  { font-size: 22px; margin: $spacing-md 0 $spacing-xs; }
+    h3  { font-size: 18px; margin: $spacing-sm 0 $spacing-xs; }
+    ul, ol { padding-left: $spacing-md; margin-bottom: $spacing-sm; }
+    li  { margin-bottom: 4px; }
+    blockquote {
+        border-left: 3px solid $color-border;
+        padding-left: $spacing-sm;
+        color: $color-text-light;
+        font-style: italic;
+        margin: $spacing-sm 0;
+    }
+    img {
+        max-width: 100%;
+        margin: $spacing-sm 0;
+        border-radius: $radius-sm;
+    }
+    code {
+        background: $color-bg-light;
+        padding: 2px 6px;
+        border-radius: $radius-sm;
+        font-size: 0.9em;
+    }
+    pre {
+        background: $color-bg-light;
+        padding: $spacing-sm;
+        border-radius: $radius-sm;
+        overflow-x: auto;
+        margin-bottom: $spacing-sm;
+
+        code { background: none; padding: 0; }
+    }
+}
+
+// ── Similar posts block ───────────────────────────────────────────────────────
+
+.similar-posts {
+    margin-top: $spacing-xl;
+}
